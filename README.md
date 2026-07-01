@@ -185,6 +185,10 @@ Initial capacity is `8` records per vector. When a vector is full, the program:
 - The interface is terminal-only.
 - The project targets Linux x86-64 only.
 
+## why i built this 
+-just a warmup for the os attempt
+
+
 ## Why This Project Is Interesting
 
 This project is a compact practice ground for real systems concepts:
