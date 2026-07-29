@@ -186,20 +186,6 @@ Initial capacity is `8` records per vector. When a vector is full, the program:
 - The project targets Linux x86-64 only.
 
 ## why i built this 
--just a warmup for the os attempt
+-just a warmup for the cerenos attempt
 
 
-## Why This Project Is Interesting
-
-This project is a compact practice ground for real systems concepts:
-
-- Building data structures without a runtime.
-- Understanding Linux syscall calling conventions.
-- Managing memory manually with `mmap` and `munmap`.
-- Writing state machines with jumps and labels.
-- Converting between ASCII input and integer values.
-- Handling record insertion, lookup, and deletion at byte level.
-
-## Status
-
-The executable and object file are already present in the repository, but rebuilding from `main.s` is the recommended way to test changes. The project is best treated as an educational low-level prototype rather than a production hospital system.
